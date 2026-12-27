@@ -6,7 +6,10 @@ class A5Osk < Formula
   license "LicenseRef-MITNC-1.0"
 
   depends_on :macos
-  depends_on macos: :sonoma
+
+  on_macos do
+    depends_on macos: :sonoma
+  end
 
   def install
     system "make", "portable"
