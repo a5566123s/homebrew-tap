@@ -1,8 +1,8 @@
 class A5Osk < Formula
   desc "Floating on-screen keyboard with configurable shortcuts for macOS"
   homepage "https://github.com/a5566123s/A5-OSK"
-  url "https://github.com/a5566123s/A5-OSK/releases/download/v1.11.0/a5-osk-1.11.0.tar.gz"
-  sha256 "df74ec69929044fb649db73646bff112706ed8b29ebcb3a1087ecee3960872d6"
+  url "https://github.com/a5566123s/A5-OSK/releases/download/v1.11.1/a5-osk-1.11.1.tar.gz"
+  sha256 "83e087863879ccaed2451dda763017cefbcda7552e5ff6e2f74e9d6a8367b07b"
   license "LicenseRef-MITNC-1.0"
 
   depends_on :macos
@@ -14,15 +14,10 @@ class A5Osk < Formula
   def install
     system "make", "portable"
     libexec.install ".build/portable/A5 OSK.app"
+    libexec.install "Tools/homebrew.sh", "Tools/signing.sh"
     (bin/"a5-osk").write <<~SH
       #!/bin/sh
-      app="#{opt_libexec}/A5 OSK.app"
-      case "$1" in
-        --path) printf '%s\\n' "$app" ;;
-        --version) exec /usr/bin/plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist" ;;
-        "") exec /usr/bin/open "$app" ;;
-        *) echo 'Usage: a5-osk [--path | --version]' >&2; exit 2 ;;
-      esac
+      exec /bin/bash "#{opt_libexec}/homebrew.sh" "$@"
     SH
   end
 
@@ -30,7 +25,10 @@ class A5Osk < Formula
     <<~EOS
       Run a5-osk to open the keyboard. Use a5-osk --path to locate the app.
       Grant Accessibility access in System Settings > Privacy & Security.
-      This locally compiled app may need permission again after an upgrade.
+      Optional: quit the app and run a5-osk --enable-signing once to create
+      or reuse a local keychain identity. After each upgrade, launch via a5-osk
+      to sign the updated copy. Grant Accessibility once to the new path.
+      The default ad hoc build may need permission again after an upgrade.
     EOS
   end
 
