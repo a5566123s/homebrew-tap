@@ -1,8 +1,9 @@
 class A5Osk < Formula
   desc "Floating on-screen keyboard with configurable shortcuts for macOS"
   homepage "https://github.com/a5566123s/A5-OSK"
-  url "https://github.com/a5566123s/A5-OSK/releases/download/v1.11.1/a5-osk-1.11.1.tar.gz"
-  sha256 "83e087863879ccaed2451dda763017cefbcda7552e5ff6e2f74e9d6a8367b07b"
+  url "https://github.com/a5566123s/A5-OSK/releases/download/v1.11.2/a5-osk-1.11.2-macos-universal.tar.gz"
+  version "1.11.2"
+  sha256 "961efdfcded34f419651cf4476587aaacfae2401e1ecd614b96eadb69c1a6a3d"
   license "LicenseRef-MITNC-1.0"
 
   depends_on :macos
@@ -12,9 +13,9 @@ class A5Osk < Formula
   end
 
   def install
-    system "make", "portable"
-    libexec.install ".build/portable/A5 OSK.app"
-    libexec.install "Tools/homebrew.sh", "Tools/signing.sh"
+    system "/usr/bin/codesign", "--verify", "--strict", "--all-architectures",
+           '-R=identifier "local.a5osk.keyboard" and certificate leaf = H"E4CF28A9024E87E3A67FB766BE3B7CD7E4AF2C39"', "A5 OSK.app"
+    libexec.install "A5 OSK.app", "homebrew.sh", "signing.sh"
     (bin/"a5-osk").write <<~SH
       #!/bin/sh
       exec /bin/bash "#{opt_libexec}/homebrew.sh" "$@"
@@ -23,12 +24,11 @@ class A5Osk < Formula
 
   def caveats
     <<~EOS
-      Run a5-osk to open the keyboard. Use a5-osk --path to locate the app.
-      Grant Accessibility access in System Settings > Privacy & Security.
-      Optional: quit the app and run a5-osk --enable-signing once to create
-      or reuse a local keychain identity. After each upgrade, launch via a5-osk
-      to sign the updated copy. Grant Accessibility once to the new path.
-      The default ad hoc build may need permission again after an upgrade.
+      Prebuilt for Apple silicon and Intel. Self-signed and not notarized by Apple.
+      macOS may block launch. Run a5-osk to start and a5-osk --path to locate the app.
+      Grant Accessibility in System Settings > Privacy & Security.
+      If you used --enable-signing before upgrading, continue launching via a5-osk
+      to keep your existing local identity. New users need no local signing key.
     EOS
   end
 
