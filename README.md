@@ -9,9 +9,15 @@ a5-osk
 
 从 1.11.2 开始，Homebrew 直接安装预编译的通用应用，支持 macOS 14 及以上的 Apple 芯片和 Intel Mac。用 `a5-osk` 启动，`a5-osk --path` 查看应用路径。退出旧版后运行 `brew upgrade a5566123s/tap/a5-osk` 更新，或用 `brew uninstall a5-osk` 卸载。
 
+**Remote desktop sizing / 平板远程**
+
+Choose 「屏宽 80%」 or 「全宽（平板远程）」 in keyboard settings. The floating launcher and its Vibe Coding toolbar scale independently of the keyboard from 100% to 200%.
+
+点键盘齿轮，可选「屏宽 80%」或「全宽（平板远程）」。右键点悬浮球，在「设置 → 悬浮球大小」中单独调整悬浮球和快捷栏的大小。
+
 **Lock screen keyboard / 锁屏键盘联动**
 
-In 1.12.0, right-click the menu bar icon and select 设置 → 锁屏键盘联动 to opt in. Keep A5 OSK running with Accessibility access and the Input menu visible. See the [lock screen guide](https://github.com/a5566123s/A5-OSK/blob/v1.12.0/README.md) before testing.
+Right-click the menu bar icon and select 设置 → 锁屏键盘联动 to opt in. Keep A5 OSK running with Accessibility access and the Input menu visible. See the [lock screen guide](https://github.com/a5566123s/A5-OSK/blob/v1.13.0/README.md) before testing.
 
 右键点菜单栏图标，勾选「设置 → 锁屏键盘联动」。日常锁屏时显示系统辅助功能键盘，解锁时只收起 A5 OSK 打开的键盘。此功能默认关闭。请保留菜单栏的输入法菜单，首次试用时备好其他解锁方式。
 
