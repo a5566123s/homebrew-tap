@@ -9,17 +9,23 @@ a5-osk
 
 从 1.11.2 开始，Homebrew 直接安装预编译的通用应用，支持 macOS 14 及以上的 Apple 芯片和 Intel Mac。用 `a5-osk` 启动，`a5-osk --path` 查看应用路径。退出旧版后运行 `brew upgrade a5566123s/tap/a5-osk` 更新，或用 `brew uninstall a5-osk` 卸载。
 
+**[1.14.0 · Settings and positioning / 设置与定位](https://github.com/a5566123s/A5-OSK/releases/tag/v1.14.0)**
+
+Hold OSK on the launcher for half a second and release to open Settings. Use the pin to prevent accidental dragging and the keyboard-and-arrow button to return to the bottom center. When moving alone cannot clear a text field, the keyboard can temporarily reduce its height while keeping its width.
+
+长按悬浮球的 OSK 区域约半秒，看到「设置」后松手，即可打开独立设置窗口。点图钉防止误拖，点旁边带下箭头的小键盘回到底部中央。固定后仍能智能避让。空间不足时，键盘会临时降低高度，保留宽度。
+
 **Remote desktop sizing / 平板远程**
 
 Choose 「屏宽 80%」 or 「全宽（平板远程）」 in keyboard settings. The floating launcher and its Vibe Coding toolbar scale independently of the keyboard from 100% to 200%.
 
-点键盘齿轮，可选「屏宽 80%」或「全宽（平板远程）」。右键点悬浮球，在「设置 → 悬浮球大小」中单独调整悬浮球和快捷栏的大小。
+点键盘齿轮，在「大小」页可选「屏宽 80%」或「全宽（平板远程）」。右键点悬浮球，在「设置 → 大小 → 悬浮球大小」中单独调整悬浮球和快捷栏的大小。
 
 **Lock screen keyboard / 锁屏键盘联动**
 
-Right-click the menu bar icon and select 设置 → 锁屏键盘联动 to opt in. Keep A5 OSK running with Accessibility access and the Input menu visible. See the [lock screen guide](https://github.com/a5566123s/A5-OSK/blob/v1.13.0/README.md) before testing.
+Right-click the menu bar icon and select 设置 → 锁屏与权限 → 锁屏键盘联动 to opt in. Keep A5 OSK running with Accessibility access and the Input menu visible. See the [lock screen guide](https://github.com/a5566123s/A5-OSK/blob/v1.14.0/README.md) before testing.
 
-右键点菜单栏图标，勾选「设置 → 锁屏键盘联动」。日常锁屏时显示系统辅助功能键盘，解锁时只收起 A5 OSK 打开的键盘。此功能默认关闭。请保留菜单栏的输入法菜单，首次试用时备好其他解锁方式。
+右键点菜单栏图标，勾选「设置 → 锁屏与权限 → 锁屏键盘联动」。日常锁屏时显示系统辅助功能键盘，解锁时只收起 A5 OSK 打开的键盘。此功能默认关闭。请保留菜单栏的输入法菜单，首次试用时备好其他解锁方式。
 
 **Signing / 更新授权**
 
