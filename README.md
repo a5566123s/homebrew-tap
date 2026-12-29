@@ -9,15 +9,15 @@ a5-osk
 
 从 1.11.2 开始，Homebrew 直接安装预编译的通用应用，支持 macOS 14 及以上的 Apple 芯片和 Intel Mac。用 `a5-osk` 启动，`a5-osk --path` 查看应用路径。退出旧版后运行 `brew upgrade a5566123s/tap/a5-osk` 更新，或用 `brew uninstall a5-osk` 卸载。
 
-**[1.15.1 · 悬浮球文本宏与触控面板 / Floating macros and touch controls](https://github.com/a5566123s/A5-OSK/releases/tag/v1.15.1)**
+**[1.16.0 · 平板分体键盘、日语候选与地球键 / Tablet split layout, Japanese candidates and globe key](https://github.com/a5566123s/A5-OSK/releases/tag/v1.16.0)**
 
-点悬浮球的 `</>`，再点「＋ → 文本宏」。选择已有的宏或新建一个，就能在快捷栏点按输入，无需打开主键盘。新面板支持大按钮和翻页，宏可与快捷键混合拖动排序。此版本还修复了 Codex 等编辑器中的文本宏插入问题，并记住「剪贴板」上次打开的标签页。
+在「设置 → 大小 → 横向分体」选择平板或电脑布局。中间可放触控板、光标编辑、数字键盘或 Vibe Coding 快捷栏，也可留白。长按地球键选择 Mac 已启用的输入法。使用系统日语输入法时，可在键盘顶部点选候选词和翻页。
 
-1.15.0 正式版用户可在「设置 → 关于与更新」点「检查更新」，再点「立即更新」。手动升级请先退出 A5 OSK，运行 `brew update && brew upgrade a5566123s/tap/a5-osk` 后，再运行 `a5-osk`。
+1.15.x 正式版用户可在「设置 → 关于与更新」中检查并安装更新。手动升级请先退出 A5 OSK，运行 `brew update && brew upgrade a5566123s/tap/a5-osk`，再运行 `a5-osk`。
 
-Tap `</>` and **＋ → 文本宏** on the launcher to pin or create a macro. The new touch panel uses large buttons and paged navigation. Drag macros alongside shortcuts to reorder them. This release fixes text insertion in Codex and remembers the last clipboard tab across launches.
+Choose a tablet or desktop split layout. The center can show a trackpad, text editing controls, a number pad or the Vibe Coding toolbar, or stay blank. Hold the globe key to select an enabled input source. Select and page through Japanese candidates when macOS exposes them through Accessibility.
 
-From 1.15.0, you can upgrade in **设置 → 关于与更新**. For a manual upgrade, quit A5 OSK, run `brew update && brew upgrade a5566123s/tap/a5-osk`, then start the app with `a5-osk`.
+From 1.15.x, upgrade in Settings → About & Updates. For a manual upgrade, quit A5 OSK, run `brew update && brew upgrade a5566123s/tap/a5-osk`, then start the app with `a5-osk`.
 
 **Remote desktop sizing / 平板远程**
 
@@ -27,7 +27,7 @@ Choose 「屏宽 80%」 or 「全宽（平板远程）」 in keyboard settings. 
 
 **Lock screen keyboard / 锁屏键盘联动**
 
-Right-click the menu bar icon and select 设置 → 锁屏与权限 → 锁屏键盘联动 to opt in. Keep A5 OSK running with Accessibility access and the Input menu visible. See the [lock screen guide](https://github.com/a5566123s/A5-OSK/blob/v1.15.0/README.md) before testing.
+Right-click the menu bar icon and select 设置 → 锁屏与权限 → 锁屏键盘联动 to opt in. Keep A5 OSK running with Accessibility access and the Input menu visible. See the [lock screen guide](https://github.com/a5566123s/A5-OSK/blob/v1.16.0/README.md) before testing.
 
 右键点菜单栏图标，勾选「设置 → 锁屏与权限 → 锁屏键盘联动」。日常锁屏时显示系统辅助功能键盘，解锁时只收起 A5 OSK 打开的键盘。此功能默认关闭。请保留菜单栏的输入法菜单，首次试用时备好其他解锁方式。
 
