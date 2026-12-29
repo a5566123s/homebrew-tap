@@ -9,13 +9,15 @@ a5-osk
 
 从 1.11.2 开始，Homebrew 直接安装预编译的通用应用，支持 macOS 14 及以上的 Apple 芯片和 Intel Mac。用 `a5-osk` 启动，`a5-osk --path` 查看应用路径。退出旧版后运行 `brew upgrade a5566123s/tap/a5-osk` 更新，或用 `brew uninstall a5-osk` 卸载。
 
-**[1.15.0 · Pinyin, split layout and updates / 拼音候选、分体与应用内更新](https://github.com/a5566123s/A5-OSK/releases/tag/v1.15.0)**
+**[1.15.1 · 悬浮球文本宏与触控面板 / Floating macros and touch controls](https://github.com/a5566123s/A5-OSK/releases/tag/v1.15.1)**
 
-从 1.14.0 或更早版本升级时，先退出 A5 OSK，运行 `brew update && brew upgrade a5566123s/tap/a5-osk`，再运行 `a5-osk`。从 1.15.0 起，可在「设置 → 关于与更新」检查和安装后续版本。
+点悬浮球的 `</>`，再点「＋ → 文本宏」。选择已有的宏或新建一个，就能在快捷栏点按输入，无需打开主键盘。新面板支持大按钮和翻页，宏可与快捷键混合拖动排序。此版本还修复了 Codex 等编辑器中的文本宏插入问题，并记住「剪贴板」上次打开的标签页。
 
-在键盘上点选豆包或系统简体拼音候选词，滑动翻页。按住空格滑动移动光标，长按字符键选择符号。在「设置 → 大小」开启横向分体。顶部「剪贴板」可管理文本宏和剪贴板历史。历史默认关闭，开启后最多在内存中保存 20 条新复制的短文本，关闭或退出即清空。
+1.15.0 正式版用户可在「设置 → 关于与更新」点「检查更新」，再点「立即更新」。手动升级请先退出 A5 OSK，运行 `brew update && brew upgrade a5566123s/tap/a5-osk` 后，再运行 `a5-osk`。
 
-If upgrading from 1.14.0 or earlier, quit A5 OSK, run `brew update && brew upgrade a5566123s/tap/a5-osk`, then run `a5-osk`. Starting with 1.15.0, use **设置 → 关于与更新** for future upgrades. The keyboard adds Pinyin suggestions, cursor control on Space, long-press symbols, a split layout, text macros and opt-in clipboard history.
+Tap `</>` and **＋ → 文本宏** on the launcher to pin or create a macro. The new touch panel uses large buttons and paged navigation. Drag macros alongside shortcuts to reorder them. This release fixes text insertion in Codex and remembers the last clipboard tab across launches.
+
+From 1.15.0, you can upgrade in **设置 → 关于与更新**. For a manual upgrade, quit A5 OSK, run `brew update && brew upgrade a5566123s/tap/a5-osk`, then start the app with `a5-osk`.
 
 **Remote desktop sizing / 平板远程**
 

@@ -1,9 +1,9 @@
 class A5Osk < Formula
   desc "Floating on-screen keyboard with configurable shortcuts for macOS"
   homepage "https://github.com/a5566123s/A5-OSK"
-  url "https://github.com/a5566123s/A5-OSK/releases/download/v1.15.0/a5-osk-1.15.0-macos-universal.tar.gz"
-  version "1.15.0"
-  sha256 "d73b64da5cdd5eeb5c0b1518e2a5524e953b6b5d8f3b187c8bc9782f820c42a5"
+  url "https://github.com/a5566123s/A5-OSK/releases/download/v1.15.1/a5-osk-1.15.1-macos-universal.tar.gz"
+  version "1.15.1"
+  sha256 "9855a405f6121db9552c59cde3f4d31114744ccc3c117ca77103191d33269cc7"
   license "LicenseRef-MITNC-1.0"
 
   depends_on :macos
