@@ -1,9 +1,9 @@
 class A5Osk < Formula
   desc "Floating on-screen keyboard with configurable shortcuts for macOS"
   homepage "https://github.com/a5566123s/A5-OSK"
-  url "https://github.com/a5566123s/A5-OSK/releases/download/v1.16.0/a5-osk-1.16.0-macos-universal.tar.gz"
-  version "1.16.0"
-  sha256 "d7e30eb2802dbf290fe622417563de2bea578fb1f0134b28a9052f4e9d0164d8"
+  url "https://github.com/a5566123s/A5-OSK/releases/download/v1.17.0/a5-osk-1.17.0-macos-universal.tar.gz"
+  version "1.17.0"
+  sha256 "db6a421496da9132c424b63de2780afdf3b16645eedc3c408e2865a406584d8f"
   license "LicenseRef-MITNC-1.0"
 
   depends_on :macos
@@ -28,8 +28,10 @@ class A5Osk < Formula
       macOS may block launch. Run a5-osk to start and a5-osk --path to locate the app.
       Grant Accessibility in System Settings > Privacy & Security.
       Hold OSK on the launcher for half a second and release to open Settings.
+      Replay the first-run guide in 设置 > 关于与更新 > 重新体验使用引导.
+      Enable launch at login in 设置 > 启动与权限 > 登录时自动启动.
       To opt in to the lock screen keyboard, right-click the menu bar icon and
-      choose 设置 > 锁屏与权限 > 锁屏键盘联动. Keep the macOS Input menu available.
+      choose 设置 > 启动与权限 > 锁屏键盘联动. Keep the macOS Input menu available.
       If you used --enable-signing before upgrading, continue launching via a5-osk
       to keep your existing local identity. New users need no local signing key.
     EOS
